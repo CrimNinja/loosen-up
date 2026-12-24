@@ -61,3 +61,7 @@ The tests need [Node.js](https://nodejs.org):
 ```sh
 node --test
 ```
+
+## License
+
+[MIT](LICENSE)
